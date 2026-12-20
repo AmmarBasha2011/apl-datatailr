@@ -1,0 +1,20 @@
+{
+  "name": "datatailr",
+  "package": "datatailr",
+  "version": "1.0.0",
+  "title": "مكتبة datatailr للغة APL",
+  "description": "مكتبة datatailr للغة APL. كلمات عربية للغة APL تلف حزمة datatailr.",
+  "entry": "datatailr_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "datatailr"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "datatailr"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-datatailr"
+}
