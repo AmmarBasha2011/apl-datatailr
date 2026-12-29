@@ -1,3 +1,5 @@
+Last updated: 2026-12-20
+
 # مكتبة datatailr للغة APL
 
 مكتبة datatailr للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `datatailr`.
